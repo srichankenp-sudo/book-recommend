@@ -1,0 +1,31 @@
+div {
+/*border: 2px solid purple;*/
+}
+
+.bg{
+background-color:#000000;
+}
+
+.bgg{
+background-color:#fecd73;
+}
+
+.bggg{
+background-color: #ffc001;
+}
+
+h3 {
+   font-family: 'Mitr' ;
+   font-weight: 600 ;
+}
+
+h5{
+    font-family: 'Pridi';
+    font-weight: 500 ;
+}
+
+p{
+    font-family: 'Pridi';
+    font-weight: 400 ;
+    font-size: large ;
+}
